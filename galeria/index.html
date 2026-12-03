@@ -545,6 +545,12 @@
   @media (max-width:980px){.gal-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
   @media (max-width:600px){.galeria{padding:44px 0 64px;} .gal-grid{grid-template-columns:1fr;} .gal-intro{grid-template-columns:1fr; gap:14px;} .gal-intro .gal-flag{justify-self:start;}}
 </style>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Galería — DIDNOTFINISH">
+<meta property="og:description" content="Fotos de atletismo y cross de DIDNOTFINISH.">
+<meta property="og:url" content="https://didnotfinish.netlify.app/galeria/">
+<meta property="og:image" content="https://didnotfinish.netlify.app/images/portada.jpg">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
 <header class="nav">
@@ -653,5 +659,7 @@ const pad=(n,l)=>String(n).padStart(l,'0');
 (function tick(){const e=Date.now()-start;const h=Math.floor(e/3600000),mi=Math.floor(e/60000)%60,sg=Math.floor(e/1000)%60,cs=Math.floor(e/10)%100;
  if(navEl)navEl.textContent=pad(h,2)+':'+pad(mi,2)+':'+pad(sg,2)+'.'+pad(cs,2); requestAnimationFrame(tick);})();
 </script>
+<script data-goatcounter="https://didnotfinish.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

@@ -37,6 +37,8 @@ export default async (req: Request, context: Context) => {
   ].filter(Boolean).join("\n");
 
   let html = await response.text();
+  // Quita las etiquetas genéricas de la portada para no duplicarlas
+  html = html.replace(/<meta (?:property="og:|name="twitter:)[^>]*>\n?/g, "");
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${escapeAttr(title)}</title>\n${tags}`);
 
   const headers = new Headers(response.headers);
