@@ -943,6 +943,263 @@ export const GENERAL_NEWS = [
 // ---------------------------------------------------------------
 export const ANDALUCIA_NEWS = [
   {
+    "slug": "previa-campeonato-andalucia-clubes-short-track-2026",
+    "date": "10 dic 2026",
+    "tag": "Atletismo andaluz",
+    "title": "Andaluz de Clubes en pista cubierta: Trops y Unicaja apuntan a otro duelo en Antequera",
+    "subtitle": "La 1ª División compite el sábado 12 y la 2ª el domingo 13. El año pasado los títulos de la máxima categoría se los repartieron Trops-Cueva de Nerja en hombres y Unicaja Jaén en mujeres.",
+    "image": "/images/antequera-sub20-clubes-2026-pertiga.jpg",
+    "imageAlt": "Concurso de pértiga en la pista cubierta de Antequera",
+    "imageCaption": "Foto de archivo: Andaluz Sub20 por clubes, Antequera, noviembre de 2026. @Finidiblanco.",
+    "body": "La pista cubierta de Antequera reúne este fin de semana a los mejores clubes absolutos de Andalucía. Veinte equipos en hombres y otros veinte en mujeres, repartidos en dos divisiones: diez compiten el <strong>sábado 12 de diciembre en 1ª</strong> y otros diez el <strong>domingo 13 en 2ª</strong>, en cada categoría. En juego están los títulos y las plazas de ascenso y descenso.",
+    "sections": [
+      {
+        "paragraphs": [
+          "Antequera · Por @Finidiblanco · Fuente: listados de inscritos y resultados oficiales (Conersys)",
+          "Las marcas que se citan son las de inscripción de esta temporada. Cuando aparece «MMP» es la mejor marca personal."
+        ]
+      },
+      {
+        "heading": "Así acabó la 1ª División en 2025",
+        "paragraphs": [
+          "Trops-Cueva de Nerja ganó en hombres con 11 puntos de ventaja sobre Unicaja Jaén. En mujeres se dio el orden inverso y la diferencia fue de solo cuatro. Delsur Coop La Palma fue tercero en las dos categorías."
+        ],
+        "tables": [
+          {
+            "caption": "1ª División 2025 · Hombres",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "Trops-Cueva de Nerja",
+                "120"
+              ],
+              [
+                "2",
+                "Unicaja Jaén",
+                "109"
+              ],
+              [
+                "3",
+                "Delsur Coop La Palma",
+                "88,5"
+              ]
+            ]
+          },
+          {
+            "caption": "1ª División 2025 · Mujeres",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "Unicaja Jaén",
+                "110"
+              ],
+              [
+                "2",
+                "Trops-Cueva de Nerja",
+                "106"
+              ],
+              [
+                "3",
+                "Delsur Coop La Palma",
+                "97"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          "Cambian tres equipos por categoría. En hombres suben Atletismo Málaga, Bahía de Cádiz y Olimpo Cádiz. En mujeres, Atletismo Málaga, Atlética Benalmádena y Olimpo Cádiz."
+        ]
+      },
+      {
+        "heading": "Los pronósticos sobre el papel",
+        "paragraphs": [
+          "Si cada prueba terminara según el orden de las marcas, Trops y Unicaja volverían a jugarse los dos títulos. Es un cálculo teórico propio: usa la marca de la temporada (o la MMP si no la hay), no incluye el 4x400 y no tiene en cuenta el estado de forma, las ausencias de última hora ni las descalificaciones."
+        ],
+        "tables": [
+          {
+            "caption": "1ª División · puntuación teórica sin relevos",
+            "headers": [
+              "Club",
+              "Hombres",
+              "Mujeres"
+            ],
+            "rows": [
+              [
+                "Trops-Cueva de Nerja",
+                "108",
+                "111"
+              ],
+              [
+                "Unicaja Jaén",
+                "100,5",
+                "106,5"
+              ],
+              [
+                "Córdoba Patrimonio",
+                "82",
+                "53"
+              ],
+              [
+                "Delsur Coop La Palma",
+                "74,5",
+                "80,5"
+              ],
+              [
+                "Trotasierra Hornachuelos",
+                "68,5",
+                "62,5"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          "En hombres, Córdoba Patrimonio se mete en la pelea por el podio: sobre el papel supera a Delsur. En mujeres, la distancia teórica entre los dos primeros es de 4,5 puntos, así que el relevo final puede decidir."
+        ]
+      },
+      {
+        "heading": "1ª División masculina: los nombres a seguir",
+        "list": [
+          "<strong>60 m:</strong> José Luis Jiménez Cabello (Unicaja) y Óscar Izquierdo (Córdoba Patrimonio) llegan empatados con 6.73. Darío Bruzón (Trops) tiene 6.94.",
+          "<strong>200 y 400 m:</strong> David Gutiérrez (Trops, 21.46) y Rodrigo Aguilar (Trops, 47.59) encabezan los listados. En el 400 les esperan Ignacio García Piñeiro (Bahía de Cádiz, 48.23) y Alejandro Núñez (At. Málaga, 48.68; MMP 47.11).",
+          "<strong>Medio fondo y fondo:</strong> Esteban León (Unicaja, 1:51.47) defiende su triunfo en 800 m. En 1.500 m, Daniel Gámez (Delsur, 3:51.36) y Mario Espárraga (Trops, 3:52.14), ganador en 2025, apuntan a un gran duelo. Nabil Sebbar (Trops) lidera el 3.000 m con 8:21.87.",
+          "<strong>60 m vallas:</strong> Gerson Izaguirre (Unicaja) es el único por debajo de 8 segundos, con 7.85.",
+          "<strong>Altura:</strong> Leandro Andria (Trops, 2.11) frente a Javier Orihuela (Unicaja, 2.01), ganador el año pasado.",
+          "<strong>Longitud y triple:</strong> Fabián Mesa (Unicaja, 7.83) lidera la longitud. En triple, Jesús López Mayor (Unicaja, 15.63) y Carlos Martín (Trops, 15.43), campeón en 2025.",
+          "<strong>Pértiga y peso:</strong> Iván García (At. Málaga, 4.61) y Juan Leyva (Trops, 4.55) en la pértiga. Alexis Ahumada (Trops, 15.85) es la referencia en peso."
+        ]
+      },
+      {
+        "heading": "1ª División femenina: los nombres a seguir",
+        "list": [
+          "<strong>60 y 200 m:</strong> María Hernández Villamor (Trops) manda en los 60 m con 7.41. En el 200, Paula Molina (Trops, 24.52) y Elena Ruiz (Bahía Algeciras, 24.83).",
+          "<strong>400 m:</strong> Ana Alba Ruiz de Diego (Unicaja) lidera con 54.58, casi dos segundos por delante de Marina Ortega (Delsur, 56.44).",
+          "<strong>800 y 1.500 m:</strong> Havana Allistone (Unicaja, 2:04.40) parte con casi siete segundos de margen en el 800. En 1.500 m, Elena Fernández (Unicaja, 4:32.04) y Daniela Sierra (Trops, 4:33.98).",
+          "<strong>3.000 m:</strong> Nazha Machrouh (Trops, 9:27.12) es la clara favorita.",
+          "<strong>60 m vallas:</strong> Alba Lobato (Trops, 8.38), ganadora en 2025, ante Wayra Romero (Unicaja, 8.79).",
+          "<strong>Altura y pértiga:</strong> Una Stancev (Trops, 1.86) y Paloma Romero (Unicaja, 3.66) intentarán repetir victoria. Atención en la pértiga a Giorgia Vian (Trops, MMP 4.05).",
+          "<strong>Longitud y triple:</strong> Raquel Lobo (Trops, 5.96) lidera la longitud y Rebeca Torres (Trotasierra, 12.67) el triple.",
+          "<strong>Peso:</strong> Carmen María Méndez (Unicaja, 13.98), Elsa Parrilla (Trotasierra, 13.84) y Sandra Ferriz (Trops, 13.38), en 60 centímetros."
+        ]
+      },
+      {
+        "heading": "2ª División: Atletismo Málaga ya no está y todo se abre",
+        "paragraphs": [
+          "Atletismo Málaga ganó las dos clasificaciones en 2025 y ahora compite en 1ª, así que habrá campeones nuevos."
+        ],
+        "tables": [
+          {
+            "caption": "2ª División 2025 · Hombres",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "Atletismo Málaga",
+                "107"
+              ],
+              [
+                "2",
+                "Atletismo Bahía de Cádiz",
+                "101,5"
+              ],
+              [
+                "3",
+                "Polideportivo Olimpo",
+                "87"
+              ],
+              [
+                "4",
+                "At. Mijas",
+                "71"
+              ],
+              [
+                "5",
+                "Camagc Atletismo",
+                "66"
+              ]
+            ]
+          },
+          {
+            "caption": "2ª División 2025 · Mujeres",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "Atletismo Málaga",
+                "97"
+              ],
+              [
+                "2",
+                "Polideportivo Olimpo",
+                "85"
+              ],
+              [
+                "3",
+                "Atlética Benalmádena",
+                "85"
+              ],
+              [
+                "4",
+                "CA Marbella del Sol",
+                "84"
+              ],
+              [
+                "5",
+                "CAIM – TED",
+                "64"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          "Con el mismo cálculo teórico, el título masculino está muy abierto: At. Mijas (78), Juventud Atletismo Granada (75), Camagc (74) y Califas (72) caben en seis puntos. En mujeres parten por delante tres equipos: Bahía de Cádiz (93), CA Chapín Jerez (85) y At. Mijas (84)."
+        ]
+      },
+      {
+        "heading": "2ª División masculina: los nombres a seguir",
+        "list": [
+          "<strong>Velocidad:</strong> Prince Yunus Sayawo (Juventud Granada, 7.03), Joel Wilson (Marbella, 7.04) y Adison Camadro (San Juan, 7.05) llegan en dos centésimas en los 60 m. En el 200, Iván Piñero (Bahía Algeciras, 21.60) y Daniel García (Juventud Granada, 21.64; MMP 21.10).",
+          "<strong>400 y 800 m:</strong> Iván Verdugo (At. Mijas, 47.87), ganador del triple en 2025, tiene la mejor marca del 400 con dos segundos y medio de ventaja. Juan Antonio Pérez García (Bahía Algeciras, 1:53.02) encabeza el 800.",
+          "<strong>Fondo:</strong> Ángel Luis Mendo (At. Mijas, 3:51.39) defiende el 1.500 m, con Enrique Romero (San Juan, 3:57.50) como rival. Mateo del Nogal (Maracena, 8:51.51) lidera el 3.000 m.",
+          "<strong>Concursos:</strong> Alfonso García Salces (Camagc, 1.83; MMP 2.09) en altura, Carlos León (San Juan, 6.75) en longitud y Manuel Gutiérrez (Califas, 4.05) en pértiga."
+        ]
+      },
+      {
+        "heading": "2ª División femenina: los nombres a seguir",
+        "list": [
+          "<strong>Triple salto:</strong> Ana Estrella de León (San Juan) firma 13.49, una marca superior a cualquiera de las inscritas en 1ª. El año pasado ganó el triple en 1ª.",
+          "<strong>Velocidad:</strong> Avril Macel (At. Mijas, 7.67) y Silvia Maestra (Marbella, 7.79), ganadora en 2025, en los 60 m. Alejandra Peláez (At. Mijas, 25.67) lidera el 200.",
+          "<strong>400 m:</strong> Cristina Bo (At. Mijas, 56.07) tiene más de cinco segundos de margen.",
+          "<strong>Medio fondo y fondo:</strong> Andrea Peña (Bahía de Cádiz, 2:19.93) en 800 m, Fátima Ramírez (Bahía de Cádiz, 4:57.83; MMP 4:29.90) en 1.500 m y Olympia del Nogal (Maracena, 10:30.50) en 3.000 m.",
+          "<strong>Vallas y concursos:</strong> Julia Olmedo (Califas, 8.92) en vallas, Maja Andersson (At. Mijas, 1.65) en altura, Patricia Pérez Gago (Chapín, 5.40) en longitud y Estrella Abato (San Juan, 11.13) en peso."
+        ]
+      },
+      {
+        "heading": "¿Vas a competir? Pide tus fotos",
+        "paragraphs": [
+          "Puedes <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSel7DCqJ7jR0WQOXi3X78KyUG2syrMtSH43JixnBUgbQKxZug/viewform\" target=\"_blank\" rel=\"noopener\">solicitar seguimiento fotográfico</a> para las dos jornadas."
+        ]
+      }
+    ]
+  },
+  {
     slug: "cronica-campeonato-andalucia-clubes-sub20-short-track-2026",
     date: "30 nov 2026",
     tag: "Atletismo andaluz",
