@@ -26,8 +26,10 @@ export const GALERIA = [
     albumUrl: "/galeria/cto-andalucia-clubes-sub20/", acceso: "publico" },
   { slug: "cto-andalucia-clubes-abs-1", date: "2026-12-12", kind: "Atletismo andaluz", andaluz: true,
     name: "Cto. Andalucía Clubes Abs. 1ª Div.", place: "Antequera, Málaga",
-    thumb: "", albumUrl: "", acceso: "publico" },
+    thumb: "/images/galeria/cto-andalucia-clubes-abs-1.jpg", thumbPos: "50% 55%",
+    albumUrl: "/galeria/cto-andalucia-clubes-abs-1/", acceso: "publico" },
   { slug: "cto-andalucia-clubes-abs-2", date: "2026-12-13", kind: "Atletismo andaluz", andaluz: true,
     name: "Cto. Andalucía Clubes Abs. 2ª Div.", place: "Antequera, Málaga",
-    thumb: "", albumUrl: "", acceso: "publico" },
+    thumb: "/images/galeria/cto-andalucia-clubes-abs-2.jpg", thumbPos: "50% 40%",
+    albumUrl: "/galeria/cto-andalucia-clubes-abs-2/", acceso: "publico" },
 ];
