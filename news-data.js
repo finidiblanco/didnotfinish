@@ -943,6 +943,320 @@ export const GENERAL_NEWS = [
 // ---------------------------------------------------------------
 export const ANDALUCIA_NEWS = [
   {
+    "slug": "cronica-andaluz-clubes-absoluto-1-division-short-track-2026",
+    "date": "14 dic 2026",
+    "tag": "Atletismo andaluz",
+    "title": "Trops-Cueva de Nerja hace doblete en la 1ª División del Andaluz de Clubes en Antequera",
+    "subtitle": "El club malagueño ganó en hombres (120 puntos) y en mujeres (113). Unicaja Jaén fue segundo en las dos categorías, y Córdoba Patrimonio (hombres) y Delsur (mujeres) completaron el podio.",
+    "image": "/images/andaluz-abs1-2026-meta.jpg",
+    "imageAlt": "Dos atletas de Trops-Cueva de Nerja y de Unicaja Jaén se lanzan hacia la línea de meta en la pista cubierta de Antequera",
+    "imageCaption": "Foto: @Finidiblanco.",
+    "body": "<strong>Antequera, 12 de diciembre de 2026.</strong> <strong>Trops-Cueva de Nerja ganó el Campeonato de Andalucía de Clubes Absoluto de 1ª División Short Track en hombres y en mujeres</strong>. En hombres sumó 120 puntos, 20 más que Unicaja Jaén Paraíso Interior (100), con Córdoba Patrimonio tercero (82). En mujeres ganó con 113, por delante de Unicaja (99) y Delsur Coop La Palma (96). El club nerjeño ganó 15 de las 26 pruebas del programa: ocho en hombres y siete en mujeres.",
+    "sections": [
+      {
+        "paragraphs": [
+          "Pista cubierta de Antequera · Por @Finidiblanco · Fuente: resultados oficiales (Conersys)",
+          "«MMP» es mejor marca personal y «MMT», mejor marca de la temporada, según las actas."
+        ]
+      },
+      {
+        "heading": "Hombres: Trops gana ocho pruebas y Unicaja aguanta el pulso",
+        "paragraphs": [
+          "Trops-Cueva de Nerja ganó los 200 m, los 3.000 m, la altura, la longitud, el triple, la pértiga, el peso y el 4x400. Fue segundo en 400 m, 800 m y 1.500 m. Unicaja Jaén ganó tres pruebas (60 m, 800 m y 1.500 m), subió al podio en nueve de las trece y terminó segundo. Córdoba Patrimonio fue tercero sin ganar ninguna prueba, pero con cinco medallas.",
+          "Delsur Coop La Palma (72), Trotasierra Hornachuelos (71) y Granada Joven (66) fueron cuarto, quinto y sexto."
+        ]
+      },
+      {
+        "heading": "Hombres: el 400 se decidió por cinco milésimas y el 1.500 por cinco centésimas",
+        "list": [
+          "<strong>60 m:</strong> José Luis Jiménez Cabello (Unicaja) ganó con 6.76. Óscar Izquierdo (Córdoba Patrimonio) fue segundo con 6.80 y Said Harras (At. Málaga), que ganó la otra serie con 6.91 (MMT), tercero.",
+          "<strong>200 m:</strong> David Gutiérrez (Trops) ganó con 21.42, más de seis décimas por delante de Pablo Montalvo (Unicaja, 22.08, MMT). Aarón Moriano (Trotasierra) fue tercero con 22.33.",
+          "<strong>400 m:</strong> Alejandro Núñez (At. Málaga) ganó con 48.81 (.801), solo cinco milésimas por delante de Rodrigo Aguilar (Trops, 48.81 (.806)), que ganó la otra serie. Daniel Arrieta (Trotasierra) fue tercero con 49.28 (MMT). David García (Olimpo Cádiz) fue descalificado por infracción de calle.",
+          "<strong>800 m:</strong> Esteban León (Unicaja) ganó con 1:56.87. Pablo Jurado (Trops) fue segundo con 1:57.64 y Federico Mercedes (Granada Joven) tercero con 1:58.28.",
+          "<strong>1.500 m:</strong> Alejandro Donaire (Unicaja) ganó con 3:50.85, cinco centésimas por delante de Mario Esparraga (Trops, 3:50.90, MMT). Miguel Ruiz (Córdoba Patrimonio) fue tercero con 3:57.98 (MMP).",
+          "<strong>3.000 m:</strong> Nabil Sebbar (Trops) ganó con 8:36.01. Manuel Cruz (Trotasierra), nacido en 2010, fue segundo con 8:38.40, y Mahmud Abnu (Córdoba Patrimonio) tercero con 8:45.77 (MMT).",
+          "<strong>60 m vallas:</strong> Gregorio Luis Crespo (Granada Joven) ganó con 8.24 (MMP), dos centésimas por delante de Gerson Vidal (Unicaja, 8.26). Alberto Peláez (Atlética Benalmádena) fue tercero con 8.51 (MMP).",
+          "<strong>Altura:</strong> Leandro Andria (Trops) ganó con 2.10. Gerson Vidal (Unicaja) fue segundo con 1.89 (MMP) y Bernardo Gajete (Trotasierra) tercero con 1.86.",
+          "<strong>Pértiga:</strong> Juan Leyva (Trops) ganó con 4.61 (MMT). Ignacio Aguilar (Córdoba Patrimonio) fue segundo con 4.40 (MMP) y Mario Domínguez (Delsur) tercero con 4.20.",
+          "<strong>Longitud:</strong> Darío Bruzón (Trops) ganó con 7.50. Alberto Martínez de Morentín (Bahía de Cádiz) fue segundo con 7.48 y Fabián Mesa (Unicaja) tercero con 7.20.",
+          "<strong>Triple salto:</strong> Carlos Martín (Trops) ganó con 14.68, cuatro centímetros más que Jesús López (Unicaja, 14.64). Gonzalo Cuns (Córdoba Patrimonio) fue tercero con 14.52.",
+          "<strong>Peso:</strong> Alexis Gastón Ahumada (Trops) ganó con 14.77. Jorge Ramírez (Delsur) fue segundo con 13.29 y Manuel Jesús Florido (Trotasierra) tercero con 11.03 (MMT).",
+          "<strong>4x400:</strong> Trops ganó con 3:20.04, por delante de Unicaja (3:22.01) y Delsur (3:23.68). Trotasierra fue descalificado."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs1-2026-fondo.jpg",
+        "imageAlt": "Pelotón de una carrera masculina de fondo con atletas de Unicaja Jaén, Trotasierra Hornachuelos y Delsur en la pista cubierta de Antequera",
+        "imageCaption": "Una de las carreras masculinas de fondo. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Mujeres: siete victorias de Trops y un 4x400 para Delsur",
+        "paragraphs": [
+          "Trops-Cueva de Nerja ganó siete pruebas en categoría femenina: 60 m, 200 m, 60 m vallas, altura, pértiga, longitud y peso. El año pasado Unicaja había ganado en mujeres con 110 puntos, cuatro más que Trops (106). Esta vez Unicaja ganó el 800 y el 1.500 y fue segundo con 99.",
+          "<strong>Delsur Coop La Palma ganó el 400 y el relevo 4x400 y fue tercero con 96 puntos</strong>, a solo tres de Unicaja. Más abajo, Trotasierra Hornachuelos (68,5) quedó por delante de Polideportivo Olimpo Cádiz (68) por medio punto."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs1-2026-pertiga.jpg",
+        "imageAlt": "Una atleta de Trotasierra Hornachuelos sujeta la pértiga durante su salto en el concurso femenino",
+        "imageCaption": "Blanca Anguiano (Trotasierra Hornachuelos), en el concurso de pértiga femenino. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Mujeres: el 3.000 lo gana una atleta nacida en 2011",
+        "list": [
+          "<strong>60 m:</strong> María Hernández (Trops) ganó con 7.53. Ariadna Esquinas (Unicaja), nacida en 2012, fue segunda con 7.59 (MMP) y Carolina Zeller (Atlética Benalmádena) tercera con 7.81 (MMP). Lola Llompart (Olimpo Cádiz) y Blanca Pérez (Granada Joven) empataron en el cuarto puesto con 7.87.",
+          "<strong>200 m:</strong> Paula Molina (Trops) ganó con 24.76, siete centésimas por delante de Esperanza Rueda (Unicaja, 24.83). Elena Ruiz (Bahía Algeciras) fue tercera con 25.11.",
+          "<strong>400 m:</strong> Marina Ortega (Delsur) ganó con 57.26. Ludivine Aubert (At. Málaga) fue segunda con 58.60 (MMP) y Malena Salazar (Olimpo Cádiz) tercera con 58.80 (MMP).",
+          "<strong>800 m:</strong> Havana Kofi Allistone Greaves (Unicaja) ganó con 2:10.63. Clara Navarro (Trops) fue segunda con 2:13.14 y María Moreno (Delsur) tercera con 2:14.26.",
+          "<strong>1.500 m:</strong> Elena Victoria Fernández (Unicaja) ganó con 4:43.76, cuatro décimas por delante de Daniela Sierra (Trops, 4:44.17). Isabel María Piñero (Delsur) fue tercera con 4:48.75 (MMT).",
+          "<strong>3.000 m:</strong> Irene Reina (Olimpo Cádiz), nacida en 2011, ganó con 10:41.29, 39 centésimas por delante de Ariadna Carrasco (Córdoba Patrimonio, 10:41.68, MMT). Laura García (Granada Joven) fue tercera con 10:44.40.",
+          "<strong>60 m vallas:</strong> Alba Lobato (Trops) ganó con 8.59. Wayra Romero (Unicaja) fue segunda con 8.76 (MMT) y Leire Jiménez (Bahía Algeciras) tercera con 8.93.",
+          "<strong>Altura:</strong> Una Stancev (Trops) ganó con 1.75. Lucía Cabrerizo (Unicaja, 1.67, MMT) fue segunda y Edna Paulo (Delsur, 1.67) tercera.",
+          "<strong>Pértiga:</strong> Giorgia Vian (Trops) ganó con 3.70 (MMT). Minerva Caamaño (Delsur) fue segunda con 3.55 (MMT) y Paloma Romero (Unicaja) tercera con 3.45. Blessing Esohe Yaya Ali (Córdoba Patrimonio) fue cuarta con 3.00.",
+          "<strong>Longitud:</strong> Carolina Durán (Trops) ganó con 5.63 (MMP). Ana María Chacón (Trotasierra) fue segunda con 5.21 (MMT) y Edna Paulo (Delsur) tercera con 5.21.",
+          "<strong>Triple salto:</strong> Rebeca Torres (Trotasierra), nacida en 2009, ganó con 12.55, por delante de Carolina Durán (Trops, 12.14), que había ganado la longitud. Arantza Isabella Ruiz (At. Málaga) fue tercera con 11.27 (MMP).",
+          "<strong>Peso:</strong> Sandra Ferriz (Trops) ganó con 13.69 (MMT). Elsa Parrilla (Trotasierra) fue segunda con 12.73 y Carmen María Méndez (Unicaja) tercera con 12.35.",
+          "<strong>4x400:</strong> Delsur ganó con 3:54.00, más de diez segundos por delante de Trops (4:04.59) y Unicaja (4:09.13)."
+        ]
+      },
+      {
+        "heading": "Clasificaciones por clubes",
+        "tables": [
+          {
+            "caption": "Hombres · puntuación final",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Trops-Cueva de Nerja</strong>",
+                "<strong>120</strong>"
+              ],
+              [
+                "2",
+                "Unicaja Jaén Paraíso Interior",
+                "100"
+              ],
+              [
+                "3",
+                "Córdoba Patrimonio C.A.C.",
+                "82"
+              ],
+              [
+                "4",
+                "DELSUR Coop La Palma",
+                "72"
+              ],
+              [
+                "5",
+                "Trotasierra Hornachuelos",
+                "71"
+              ],
+              [
+                "6",
+                "Granada Joven",
+                "66"
+              ],
+              [
+                "7",
+                "At. Málaga",
+                "62"
+              ],
+              [
+                "8",
+                "Atlética Benalmádena",
+                "48"
+              ],
+              [
+                "9",
+                "Atletismo Bahía de Cádiz",
+                "46"
+              ],
+              [
+                "10",
+                "Polideportivo Olimpo Cádiz",
+                "42"
+              ]
+            ]
+          },
+          {
+            "caption": "Mujeres · puntuación final",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Trops-Cueva de Nerja</strong>",
+                "<strong>113</strong>"
+              ],
+              [
+                "2",
+                "Unicaja Jaén Paraíso Interior",
+                "99"
+              ],
+              [
+                "3",
+                "DELSUR Coop La Palma",
+                "96"
+              ],
+              [
+                "4",
+                "Trotasierra Hornachuelos",
+                "68,5"
+              ],
+              [
+                "5",
+                "Polideportivo Olimpo Cádiz",
+                "68"
+              ],
+              [
+                "6",
+                "Córdoba Patrimonio C.A.C.",
+                "60"
+              ],
+              [
+                "7",
+                "At. Málaga",
+                "56"
+              ],
+              [
+                "8",
+                "Granada Joven",
+                "54,5"
+              ],
+              [
+                "9",
+                "Atlética Benalmádena",
+                "54"
+              ],
+              [
+                "10",
+                "Bahía Algeciras",
+                "45"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Medallero",
+        "paragraphs": [
+          "Trops-Cueva de Nerja ganó 22 medallas entre hombres y mujeres, 15 de ellas de oro. Unicaja Jaén sumó 18, con nueve platas, y Delsur fue tercero con 10 medallas, seis de ellas de bronce."
+        ],
+        "tables": [
+          {
+            "caption": "Medallero conjunto (individual y relevos)",
+            "headers": [
+              "Club",
+              "Oro",
+              "Plata",
+              "Bronce",
+              "Total"
+            ],
+            "rows": [
+              [
+                "<strong>Trops-Cueva de Nerja</strong>",
+                "15",
+                "7",
+                "0",
+                "<strong>22</strong>"
+              ],
+              [
+                "Unicaja Jaén Paraíso Interior",
+                "5",
+                "9",
+                "4",
+                "18"
+              ],
+              [
+                "DELSUR Coop La Palma",
+                "2",
+                "2",
+                "6",
+                "10"
+              ],
+              [
+                "Trotasierra Hornachuelos",
+                "1",
+                "3",
+                "4",
+                "8"
+              ],
+              [
+                "At. Málaga",
+                "1",
+                "1",
+                "2",
+                "4"
+              ],
+              [
+                "Granada Joven",
+                "1",
+                "0",
+                "2",
+                "3"
+              ],
+              [
+                "Polideportivo Olimpo Cádiz",
+                "1",
+                "0",
+                "1",
+                "2"
+              ],
+              [
+                "Córdoba Patrimonio C.A.C.",
+                "0",
+                "3",
+                "3",
+                "6"
+              ],
+              [
+                "Atletismo Bahía de Cádiz",
+                "0",
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "Atlética Benalmádena",
+                "0",
+                "0",
+                "2",
+                "2"
+              ],
+              [
+                "Bahía Algeciras",
+                "0",
+                "0",
+                "2",
+                "2"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          "Medallero elaborado por DIDNOTFINISH a partir de las clasificaciones oficiales de cada prueba."
+        ]
+      },
+      {
+        "heading": "Fotos del Andaluz",
+        "paragraphs": [
+          "Ya puedes ver los álbumes de la <a href=\"/galeria/cto-andalucia-clubes-abs-1/\">1ª División</a> y de la <a href=\"/galeria/cto-andalucia-clubes-abs-2/\">2ª División</a>."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "previa-campeonato-andalucia-clubes-short-track-2026",
     "date": "10 dic 2026",
     "tag": "Atletismo andaluz",
