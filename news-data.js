@@ -943,6 +943,324 @@ export const GENERAL_NEWS = [
 // ---------------------------------------------------------------
 export const ANDALUCIA_NEWS = [
   {
+    "slug": "cronica-andaluz-clubes-absoluto-2-division-short-track-2026",
+    "date": "15 dic 2026",
+    "tag": "Atletismo andaluz",
+    "title": "Bahía de Cádiz y Bahía de Algeciras ganan la 2ª División del Andaluz de Clubes y lideran los ascensos a Primera",
+    "subtitle": "El equipo femenino gaditano sumó 95 puntos y el masculino algecireño, 95,5. Los tres primeros de cada categoría suben a Primera: Mijas y Maracena en mujeres, y Califas-Universidad de Córdoba y Juventud Atletismo Granada en hombres.",
+    "image": "/images/andaluz-abs2-2026-altura.jpg",
+    "imageAlt": "Una atleta de San Juan Aznalfarache supera el listón en el concurso de salto de altura de la 2ª División en la pista cubierta de Antequera",
+    "imageCaption": "Salto de altura femenino de la 2ª División. Foto: @Finidiblanco.",
+    "body": "<strong>Antequera, 13 de diciembre de 2026.</strong> <strong>El Atletismo Bahía de Cádiz ganó en mujeres y el Bahía de Algeciras en hombres el Campeonato de Andalucía de Clubes Absoluto de 2ª División Short Track</strong>, y suben a la 1ª División. Las gaditanas sumaron 95 puntos, ocho más que At. Mijas (87), con Atletismo Maracena tercero (84,5). Los algecireños ganaron en hombres con 95,5, nueve puntos y medio más que Califas-Univ. de Córdoba (86), con Juventud Atletismo Granada tercero (84). Como ascienden los tres primeros de cada categoría, también lo hacen Mijas y Maracena en mujeres y Califas y Juventud Atletismo Granada en hombres.",
+    "sections": [
+      {
+        "paragraphs": [
+          "Pista cubierta de Antequera · Por @Finidiblanco · Fuente: resultados oficiales (Conersys)",
+          "«MMP» es mejor marca personal y «MMT», mejor marca de la temporada, según las actas."
+        ]
+      },
+      {
+        "heading": "Hombres: Bahía de Algeciras gana con tres oros y ocho podios",
+        "paragraphs": [
+          "El Bahía de Algeciras ganó el 200 m, el 800 m y el 4x400 y subió al podio en ocho de las trece pruebas. Califas-Univ. de Córdoba (86), con una victoria (pértiga) y dos segundos puestos, fue segundo, a nueve puntos y medio. Juventud Atletismo Granada (84), con cuatro platas, fue tercero por dos puntos. Camagc Atletismo (75) y CA Chapín Jerez (71,5) fueron cuarto y quinto."
+        ],
+        "list": [
+          "<strong>60 m:</strong> Joel Wilson (Marbella del Sol) ganó con 6.99 (MMP). Raúl Jiménez (Camagc) fue segundo con 7.07 (MMP) y Noah Jiménez (Bahía de Algeciras) tercero con 7.08 (MMT).",
+          "<strong>200 m:</strong> Iván Piñero (Bahía de Algeciras) ganó con 22.20. César Mancilla (Maracena) fue segundo con 22.32 (MMP) y Daniel García (Juventud Granada) tercero con 22.35.",
+          "<strong>400 m:</strong> Iván Verdugo (Mijas) ganó con 49.28. Sacó más de un segundo al segundo clasificado. Antonio López (Bahía de Algeciras) fue segundo con 50.42 (MMP) y Miguel Ángel Sánchez (Juventud Granada) tercero con 50.95.",
+          "<strong>800 m:</strong> Juan Antonio Pérez (Bahía de Algeciras) ganó con 1:56.96. Javier Pérez (Chapín Jerez) fue segundo con 1:58.91 y Eduardo Ramírez (San Juan Aznalfarache) tercero con 2:01.22 (MMT).",
+          "<strong>1.500 m:</strong> Enrique Romero (San Juan Aznalfarache) ganó con 4:07.94. Ganó con casi doce segundos de ventaja. Manuel Guerrero (Chapín Jerez) fue segundo con 4:19.62 y Pablo Jiménez (Bahía de Algeciras) tercero con 4:20.02 (MMP).",
+          "<strong>3.000 m:</strong> Mateo del Nogal (Maracena) ganó con 9:06.52. Cristian Benítez (Marbella del Sol) fue segundo con 9:15.86 y Fidel Ruiz (Bahía de Algeciras) tercero con 9:20.76.",
+          "<strong>60 m vallas:</strong> Eduardo Ramírez (San Juan Aznalfarache) ganó con 8.81 (MMP). Juan Jesús Martín (Califas) fue segundo con 8.94 (MMP) y Eloy Haro (Marbella del Sol) tercero con 9.33 (MMP).",
+          "<strong>Altura:</strong> Alfonso García (Camagc) ganó con 1.86. Martín Ortega (Juventud Granada) fue segundo con 1.83 (MMP) y Daniel Roldán (Chapín Jerez) tercero con 1.75.",
+          "<strong>Longitud:</strong> Ander Peña (Juventud Granada) ganó con 6.69 (MMP). Se decidió por un solo centímetro. Alfonso García (Camagc) fue segundo con 6.68 (MMP) y Carlos León (San Juan Aznalfarache) tercero con 6.51.",
+          "<strong>Triple salto:</strong> Carlos León (San Juan Aznalfarache) ganó con 12.89 (MMP). Juan Pérez (Califas) fue segundo con 12.83 (MMP) y Francisco Miguel Suárez-Varela (Chapín Jerez) tercero con 12.21.",
+          "<strong>Pértiga:</strong> Manuel Gutiérrez (Califas) ganó con 3.80. Jesús Sevilla (Juventud Granada) fue segundo con 3.60 y Djao Conti (Bahía de Algeciras) tercero con 2.90.",
+          "<strong>Peso:</strong> Javier Ríos (Antorcha-Andújar) ganó con 10.25 (MMT). David González (Juventud Granada) fue segundo con 10.19 y Francisco Javier Flor (Camagc) tercero con 9.90 (MMT).",
+          "<strong>4x400:</strong> Bahía de Algeciras ganó con 3:24.01 (MMP). Sacó más de doce segundos al segundo. Juventud Atletismo Granada fue segundo (3:36.13 (MMP)) y Marbella del Sol tercero (3:36.46 (MMP))."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs2-2026-longitud.jpg",
+        "imageAlt": "Un saltador de longitud con camiseta amarilla vuela sobre el foso de arena de la pista cubierta de Antequera",
+        "imageCaption": "Salto de longitud masculino de la 2ª División. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Mujeres: el Bahía de Cádiz gana sin ganar ninguna prueba",
+        "paragraphs": [
+          "El Bahía de Cádiz no ganó ninguna prueba, pero fue segundo en 60 m vallas, 1.500 m y 4x400, tercero en 60 m, 800 m y altura, y puntuó en las trece, lo que le dio el título con 95 puntos. At. Mijas (87) ganó cuatro pruebas (60 m, 200 m, 400 m y altura), San Juan Aznalfarache (84) otras cuatro (1.500 m, triple, peso y 4x400) y CA Chapín Jerez (84) tres (800 m, pértiga y longitud). Maracena (84,5) fue tercero con una sola victoria, el 3.000 m.",
+          "San Juan Aznalfarache y Chapín Jerez empataron a 84 puntos, y la clasificación oficial coloca cuarto a San Juan. Juventud Atletismo Granada (77) fue sexto."
+        ],
+        "list": [
+          "<strong>60 m:</strong> Avril Macel (Mijas) ganó con 7.70. Julia Tirado (Juventud Granada) fue segundo con 7.86 (MMP) y Sara Alonso (Bahía de Cádiz) tercero con 8.02 (MMT).",
+          "<strong>200 m:</strong> Alejandra Peláez (Mijas) ganó con 25.85. Ana Escobar (Maracena) fue segundo con 26.53 (MMP) y Lucía Ruiz (San Juan Aznalfarache) tercero con 26.58 (MMP).",
+          "<strong>400 m:</strong> Cristina Bo (Mijas) ganó con 56.63. Lola Andrade (Marbella del Sol) fue segundo con 59.71 (MMP) y Ana Olvera (Maracena) tercero con 1:01.82.",
+          "<strong>800 m:</strong> Ana María Letrán (Chapín Jerez) ganó con 2:21.41. Ana González (Maracena) fue segundo con 2:25.52 y Andrea Peña (Bahía de Cádiz) tercero con 2:28.98.",
+          "<strong>1.500 m:</strong> Elia García (San Juan Aznalfarache) ganó con 4:51.76 (MMP). Fátima Ramírez (Bahía de Cádiz) fue segundo con 5:00.97 y Almudena García (Maracena) tercero con 5:14.08 (MMT).",
+          "<strong>3.000 m:</strong> Olympia del Nogal (Maracena) ganó con 11:05.39. Inma Corpas (Virgen del Castillo) fue segundo con 11:10.98 y Christelle Vall (Marbella del Sol) tercero con 11:25.77.",
+          "<strong>60 m vallas:</strong> Julia Olmedo (Califas) ganó con 9.25. Annabelle Guenther (Bahía de Cádiz) fue segundo con 9.53 (MMP) y Carolina Durán (Chapín Jerez) tercero con 9.93.",
+          "<strong>Altura:</strong> Maja Andersson (Mijas) ganó con 1.61. Marta Moreno (Chapín Jerez) fue segundo con 1.58 (MMP) y Victoria Guenther (Bahía de Cádiz) tercero con 1.50 (MMP).",
+          "<strong>Pértiga:</strong> Martina Hermoso (Chapín Jerez) ganó con 2.55 (MMP). Paula Molina (Juventud Granada) y Adriana Sánchez (CAIM-TED) empataron en el segundo puesto con 2.40 (MMP las dos).",
+          "<strong>Longitud:</strong> Patricia Pérez (Chapín Jerez) ganó con 5.47 (MMT). Paula Molina (Juventud Granada) fue segundo con 5.36 (MMT) y Sara de la Fuente (Mijas) tercero con 5.26.",
+          "<strong>Triple salto:</strong> Ana Estrella de León (San Juan Aznalfarache) ganó con 12.86. Ganó con 1,36 m de ventaja. Alejandra Peláez (Mijas) fue segundo con 11.50 y Belén Prieto (Chapín Jerez) tercero con 11.48 (MMP).",
+          "<strong>Peso:</strong> Estrella Abato (San Juan Aznalfarache) ganó con 10.25. Tíscar Bustos (Juventud Granada) fue segundo con 9.54 y Carmen Lucía Moraila (Maracena) tercero con 9.38.",
+          "<strong>4x400:</strong> San Juan Aznalfarache ganó con 4:15.29 (MMP). La diferencia fue de menos de dos segundos. Atletismo Bahía de Cádiz fue segundo (4:17.14 (MMP)) y Marbella del Sol tercero (4:21.72 (MMP))."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs2-2026-altura.jpg",
+        "imageAlt": "Una atleta con la camiseta de San Juan Aznalfarache salta por encima del listón en la pista cubierta de Antequera",
+        "imageCaption": "Una saltadora de San Juan Aznalfarache, cuarto clasificado en mujeres. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Clasificaciones por clubes",
+        "tables": [
+          {
+            "caption": "Hombres · puntuación final",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Bahía de Algeciras</strong>",
+                "<strong>95,5</strong>"
+              ],
+              [
+                "2",
+                "Califas - Univ. de Córdoba",
+                "86"
+              ],
+              [
+                "3",
+                "Juventud Atletismo Granada",
+                "84"
+              ],
+              [
+                "4",
+                "Camagc Atletismo",
+                "75"
+              ],
+              [
+                "5",
+                "CA Chapín Jerez",
+                "71,5"
+              ],
+              [
+                "6",
+                "San Juan Aznalfarache",
+                "70,5"
+              ],
+              [
+                "7",
+                "CA Marbella del Sol",
+                "69,5"
+              ],
+              [
+                "8",
+                "Antorcha-Andújar",
+                "53"
+              ],
+              [
+                "9",
+                "At. Mijas",
+                "49"
+              ],
+              [
+                "10",
+                "Atletismo Maracena",
+                "46"
+              ]
+            ]
+          },
+          {
+            "caption": "Mujeres · puntuación final",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Atletismo Bahía de Cádiz</strong>",
+                "<strong>95</strong>"
+              ],
+              [
+                "2",
+                "At. Mijas",
+                "87"
+              ],
+              [
+                "3",
+                "Atletismo Maracena",
+                "84,5"
+              ],
+              [
+                "4",
+                "San Juan Aznalfarache",
+                "84"
+              ],
+              [
+                "5",
+                "CA Chapín Jerez",
+                "84"
+              ],
+              [
+                "6",
+                "Juventud Atletismo Granada",
+                "77"
+              ],
+              [
+                "7",
+                "CA Marbella del Sol",
+                "57"
+              ],
+              [
+                "8",
+                "Califas - Univ. de Córdoba",
+                "49"
+              ],
+              [
+                "9",
+                "CAIM - TED",
+                "44"
+              ],
+              [
+                "10",
+                "Virgen del Castillo",
+                "43,5"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Medallero",
+        "paragraphs": [
+          "San Juan Aznalfarache fue el club con más oros (siete: tres en hombres y cuatro en mujeres). Juventud Atletismo Granada sumó más medallas (11), ocho de ellas platas, pero solo ganó una prueba."
+        ],
+        "tables": [
+          {
+            "caption": "Medallero conjunto (individual y relevos)",
+            "headers": [
+              "Club",
+              "Oro",
+              "Plata",
+              "Bronce",
+              "Total"
+            ],
+            "rows": [
+              [
+                "<strong>San Juan Aznalfarache</strong>",
+                "7",
+                "0",
+                "3",
+                "<strong>10</strong>"
+              ],
+              [
+                "At. Mijas",
+                "5",
+                "1",
+                "1",
+                "7"
+              ],
+              [
+                "CA Chapín Jerez",
+                "3",
+                "3",
+                "4",
+                "10"
+              ],
+              [
+                "Bahía de Algeciras",
+                "3",
+                "1",
+                "4",
+                "8"
+              ],
+              [
+                "Atletismo Maracena",
+                "2",
+                "3",
+                "3",
+                "8"
+              ],
+              [
+                "Califas - Univ. de Córdoba",
+                "2",
+                "2",
+                "0",
+                "4"
+              ],
+              [
+                "Juventud Atletismo Granada",
+                "1",
+                "8",
+                "2",
+                "11"
+              ],
+              [
+                "CA Marbella del Sol",
+                "1",
+                "2",
+                "4",
+                "7"
+              ],
+              [
+                "Camagc Atletismo",
+                "1",
+                "2",
+                "1",
+                "4"
+              ],
+              [
+                "Antorcha-Andújar",
+                "1",
+                "0",
+                "0",
+                "1"
+              ],
+              [
+                "Atletismo Bahía de Cádiz",
+                "0",
+                "3",
+                "3",
+                "6"
+              ],
+              [
+                "Virgen del Castillo",
+                "0",
+                "1",
+                "0",
+                "1"
+              ],
+              [
+                "CAIM - TED",
+                "0",
+                "1",
+                "0",
+                "1"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Con el ascenso, un cruce de caminos",
+        "paragraphs": [
+          "En la 1ª División, el Bahía de Cádiz masculino acabó noveno con 46 puntos, a dos de Atlética Benalmádena, y descendió. Su equipo femenino hace el camino contrario y vuelve a la máxima categoría."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "cronica-andaluz-clubes-absoluto-1-division-short-track-2026",
     "date": "14 dic 2026",
     "tag": "Atletismo andaluz",
