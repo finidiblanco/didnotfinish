@@ -946,12 +946,12 @@ export const ANDALUCIA_NEWS = [
     "slug": "cronica-andaluz-clubes-absoluto-2-division-short-track-2026",
     "date": "15 dic 2026",
     "tag": "Atletismo andaluz",
-    "title": "Bahía de Cádiz y Bahía de Algeciras ganan la 2ª División del Andaluz de Clubes y suben a Primera",
-    "subtitle": "El equipo femenino gaditano sumó 95 puntos y el masculino algecireño, 95,5. Mijas fue segundo en mujeres y Los Califas, segundo en hombres, también asciende, según la prensa local.",
+    "title": "Bahía de Cádiz y Bahía de Algeciras ganan la 2ª División del Andaluz de Clubes y lideran los ascensos a Primera",
+    "subtitle": "El equipo femenino gaditano sumó 95 puntos y el masculino algecireño, 95,5. Los tres primeros de cada categoría suben a Primera: Mijas y Maracena en mujeres, y Califas-Universidad de Córdoba y Juventud Atletismo Granada en hombres.",
     "image": "/images/andaluz-abs2-2026-altura.jpg",
     "imageAlt": "Una atleta de San Juan Aznalfarache supera el listón en el concurso de salto de altura de la 2ª División en la pista cubierta de Antequera",
     "imageCaption": "Salto de altura femenino de la 2ª División. Foto: @Finidiblanco.",
-    "body": "<strong>Antequera, 13 de diciembre de 2026.</strong> <strong>El Atletismo Bahía de Cádiz ganó en mujeres y el Bahía de Algeciras en hombres el Campeonato de Andalucía de Clubes Absoluto de 2ª División Short Track</strong>, y los dos equipos suben a la 1ª División. Las gaditanas sumaron 95 puntos, ocho más que Atletismo Mijas (87), con Atletismo Maracena tercero (84,5). Los algecireños ganaron en hombres con 95,5 puntos, por delante de Califas-Universidad de Córdoba y de Juventud Atletismo Granada.",
+    "body": "<strong>Antequera, 13 de diciembre de 2026.</strong> <strong>El Atletismo Bahía de Cádiz ganó en mujeres y el Bahía de Algeciras en hombres el Campeonato de Andalucía de Clubes Absoluto de 2ª División Short Track</strong>, y suben a la 1ª División. Como ascienden los tres primeros de cada categoría, también lo hacen Mijas y Maracena en mujeres, y Califas-Universidad de Córdoba y Juventud Atletismo Granada en hombres. Las gaditanas sumaron 95 puntos, ocho más que Atletismo Mijas (87), con Atletismo Maracena tercero (84,5). Los algecireños ganaron en hombres con 95,5 puntos, por delante de Califas-Universidad de Córdoba y de Juventud Atletismo Granada.",
     "sections": [
       {
         "paragraphs": [
@@ -962,7 +962,7 @@ export const ANDALUCIA_NEWS = [
         "heading": "Mujeres: Bahía de Cádiz gana sin ganar ninguna prueba",
         "paragraphs": [
           "El Bahía de Cádiz no ganó ninguna prueba individual, pero puntuó en las trece del programa, y eso le bastó para ser campeón y subir a Primera. Entre sus mejores marcas figuran el segundo puesto de Annabelle Guenther en 60 m vallas (9.53) y el de Fátima Ramírez Núñez en 1.500 m (5:00.97).",
-          "Detrás del campeón hubo una lucha muy cerrada: Maracena (84,5), San Juan Aznalfarache (84) y Chapín Jerez (84) quedaron separados por medio punto, y Juventud Atletismo Granada (77) fue sexto."
+          "Mijas (87) y Maracena (84,5) completaron los puestos de ascenso. Detrás hubo una lucha muy cerrada: Maracena (84,5), San Juan Aznalfarache (84) y Chapín Jerez (84) quedaron separados por medio punto, y Juventud Atletismo Granada (77) fue sexto."
         ]
       },
       {
@@ -976,7 +976,7 @@ export const ANDALUCIA_NEWS = [
         "heading": "Hombres: el 4x400 y el 800 llevan al Bahía de Algeciras a lo más alto",
         "paragraphs": [
           "El Bahía de Algeciras ganó con 95,5 puntos y ascendió a la 1ª División andaluza. Sus victorias llegaron en el 200 m, el 800 m y el relevo 4x400, además de varios podios individuales y numerosas marcas personales.",
-          "Según el Córdoba BN, Los Califas, que terminó segundo, también sube a la máxima categoría andaluza."
+          "Con el ascenso de los tres primeros, Los Califas (segundo) y Juventud Atletismo Granada (tercero) también suben a la máxima categoría andaluza."
         ],
         "list": [
           "<strong>200 m:</strong> Iván Piñero (Bahía de Algeciras) ganó con 22.20.",
