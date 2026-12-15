@@ -943,6 +943,135 @@ export const GENERAL_NEWS = [
 // ---------------------------------------------------------------
 export const ANDALUCIA_NEWS = [
   {
+    "slug": "cronica-andaluz-clubes-absoluto-2-division-short-track-2026",
+    "date": "15 dic 2026",
+    "tag": "Atletismo andaluz",
+    "title": "Bahía de Cádiz y Bahía de Algeciras ganan la 2ª División del Andaluz de Clubes y suben a Primera",
+    "subtitle": "El equipo femenino gaditano sumó 95 puntos y el masculino algecireño, 95,5. Mijas fue segundo en mujeres y Los Califas, segundo en hombres, también asciende, según la prensa local.",
+    "image": "/images/andaluz-abs2-2026-altura.jpg",
+    "imageAlt": "Una atleta de San Juan Aznalfarache supera el listón en el concurso de salto de altura de la 2ª División en la pista cubierta de Antequera",
+    "imageCaption": "Salto de altura femenino de la 2ª División. Foto: @Finidiblanco.",
+    "body": "<strong>Antequera, 13 de diciembre de 2026.</strong> <strong>El Atletismo Bahía de Cádiz ganó en mujeres y el Bahía de Algeciras en hombres el Campeonato de Andalucía de Clubes Absoluto de 2ª División Short Track</strong>, y los dos equipos suben a la 1ª División. Las gaditanas sumaron 95 puntos, ocho más que Atletismo Mijas (87), con Atletismo Maracena tercero (84,5). Los algecireños ganaron en hombres con 95,5 puntos, por delante de Califas-Universidad de Córdoba y de Juventud Atletismo Granada.",
+    "sections": [
+      {
+        "paragraphs": [
+          "Pista cubierta de Antequera · Por @Finidiblanco · Datos de la prensa local (Cadiznoticias, Algeciras Al Minuto, Beloud y Córdoba BN)"
+        ]
+      },
+      {
+        "heading": "Mujeres: Bahía de Cádiz gana sin ganar ninguna prueba",
+        "paragraphs": [
+          "El Bahía de Cádiz no ganó ninguna prueba individual, pero puntuó en las trece del programa, y eso le bastó para ser campeón y subir a Primera. Entre sus mejores marcas figuran el segundo puesto de Annabelle Guenther en 60 m vallas (9.53) y el de Fátima Ramírez Núñez en 1.500 m (5:00.97).",
+          "Detrás del campeón hubo una lucha muy cerrada: Maracena (84,5), San Juan Aznalfarache (84) y Chapín Jerez (84) quedaron separados por medio punto, y Juventud Atletismo Granada (77) fue sexto."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs2-2026-altura.jpg",
+        "imageAlt": "Una atleta con la camiseta de San Juan Aznalfarache salta por encima del listón en la pista cubierta de Antequera",
+        "imageCaption": "Una saltadora de San Juan Aznalfarache, cuarto clasificado en mujeres. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Hombres: el 4x400 y el 800 llevan al Bahía de Algeciras a lo más alto",
+        "paragraphs": [
+          "El Bahía de Algeciras ganó con 95,5 puntos y ascendió a la 1ª División andaluza. Sus victorias llegaron en el 200 m, el 800 m y el relevo 4x400, además de varios podios individuales y numerosas marcas personales.",
+          "Según el Córdoba BN, Los Califas, que terminó segundo, también sube a la máxima categoría andaluza."
+        ],
+        "list": [
+          "<strong>200 m:</strong> Iván Piñero (Bahía de Algeciras) ganó con 22.20.",
+          "<strong>400 m:</strong> Antonio López (Bahía de Algeciras) fue segundo con 50.42.",
+          "<strong>800 m:</strong> Juan Pérez (Bahía de Algeciras) ganó con 1:56.96, marca que supera la mínima nacional sub-18.",
+          "<strong>4x400:</strong> Piñero, López, Márquez y Pérez ganaron con 3:24.01.",
+          "<strong>Terceros puestos del equipo:</strong> Noah M. Jiménez (60 m, 7.08), Pablo Jiménez (1.500 m, 4:20.02), Fidel Ruiz (3.000 m, 9:20.76) y Djao Conti (pértiga, 2.90)."
+        ]
+      },
+      {
+        "image": "/images/andaluz-abs2-2026-longitud.jpg",
+        "imageAlt": "Un saltador de longitud con camiseta amarilla vuela sobre el foso de arena de la pista cubierta de Antequera",
+        "imageCaption": "Salto de longitud masculino de la 2ª División. Foto: @Finidiblanco.",
+        "imageWidth": 900,
+        "imageHeight": 1201
+      },
+      {
+        "heading": "Clasificación por clubes",
+        "tables": [
+          {
+            "caption": "Mujeres · seis primeros clasificados",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Atletismo Bahía de Cádiz</strong>",
+                "<strong>95</strong>"
+              ],
+              [
+                "2",
+                "Atletismo Mijas",
+                "87"
+              ],
+              [
+                "3",
+                "Atletismo Maracena",
+                "84,5"
+              ],
+              [
+                "4",
+                "San Juan Aznalfarache",
+                "84"
+              ],
+              [
+                "5",
+                "CA Chapín Jerez",
+                "84"
+              ],
+              [
+                "6",
+                "Juventud Atletismo Granada",
+                "77"
+              ]
+            ]
+          },
+          {
+            "caption": "Hombres · podio",
+            "headers": [
+              "Pos.",
+              "Club",
+              "Puntos"
+            ],
+            "rows": [
+              [
+                "1",
+                "<strong>Bahía de Algeciras</strong>",
+                "<strong>95,5</strong>"
+              ],
+              [
+                "2",
+                "Califas-Universidad de Córdoba",
+                "—"
+              ],
+              [
+                "3",
+                "Juventud Atletismo Granada",
+                "—"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Con el ascenso, un cruce de caminos",
+        "paragraphs": [
+          "En la 1ª División, el Bahía de Cádiz masculino acabó noveno con 46 puntos, a dos de Atlética Benalmádena, y descendió. Su equipo femenino hace el camino contrario y vuelve a la máxima categoría."
+        ]
+      }
+    ]
+  },
+  {
     "slug": "cronica-andaluz-clubes-absoluto-1-division-short-track-2026",
     "date": "14 dic 2026",
     "tag": "Atletismo andaluz",
