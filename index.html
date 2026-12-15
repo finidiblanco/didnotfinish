@@ -62,6 +62,9 @@
   nav.links a{text-decoration:none; color:var(--ink); opacity:0.72; transition:opacity .15s;}
   nav.links a:hover{opacity:1;}
   nav.links a:focus-visible, .brand:focus-visible{outline:2px solid var(--track); outline-offset:3px;}
+  @media (max-width:1100px){ nav.links{gap:16px; font-size:13px;} .nav-clock{display:none;} }
+  .ficha-link{text-decoration:underline dotted; text-decoration-color:var(--andalucia); text-decoration-thickness:2px; text-underline-offset:3px;}
+  .ficha-link:hover{color:var(--andalucia-dark); text-decoration-style:solid;}
   .nav-clock{
     font-family:var(--mono); font-size:13px; color:var(--track-dark);
     display:flex; align-items:center; gap:6px;
@@ -545,7 +548,10 @@
     <nav class="links">
       <a href="#noticias">NOTICIAS</a>
       <a href="#andalucia">ATLETISMO ANDALUZ</a>
+      <a href="/records/">RÉCORDS</a>
       <a href="#calendario">CALENDARIO</a>
+      <a href="/resultados/">RESULTADOS</a>
+      <a href="/atletas/">ATLETAS</a>
       <a href="/galeria">GALERÍA</a>
     </nav>
     <div class="nav-clock"><span class="dot"></span><span id="navTime">00:00:00.00</span></div>
@@ -556,7 +562,10 @@
   <nav class="mobile-menu" id="mobileMenu">
     <a href="#noticias">NOTICIAS</a>
     <a href="#andalucia">ATLETISMO ANDALUZ</a>
+    <a href="/records/">RÉCORDS</a>
     <a href="#calendario">CALENDARIO</a>
+    <a href="/resultados/">RESULTADOS</a>
+    <a href="/atletas/">ATLETAS</a>
     <a href="/galeria">GALERÍA</a>
   </nav>
 </header>
@@ -1761,6 +1770,10 @@
       <a href="#andalucia">Atletismo andaluz</a>
       <a href="#calendario">Calendario</a>
       <a href="/galeria">Galería</a>
+      <a href="/records/">Récords de Andalucía</a>
+      <a href="/resultados/">Resultados</a>
+      <a href="/atletas/">Atletas</a>
+      <a href="/clubes/">Clubes</a>
     </div>
   </div>
 </footer>
@@ -2123,6 +2136,50 @@
       else { n.textContent = diff; l.textContent = 'días'; }
       if (!nextMarked){ el.classList.add('next'); nextMarked = true; }
     });
+  })();
+
+  // ---------------------------------------------------------------
+  // FICHAS: enlaza la primera mención de cada atleta o club dentro de
+  // las crónicas con su ficha (/atletas/... o /clubes/...). La lista
+  // sale de /fichas.json, que genera scripts/generate-pages.mjs.
+  // ---------------------------------------------------------------
+  (async function(){
+    try{
+      const res = await fetch('/fichas.json');
+      if(!res.ok) return;
+      const list = await res.json();
+      const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const pairs = [];
+      list.forEach(f => f.a.forEach(a => pairs.push({ alias: a, url: f.u, re: new RegExp('(?<![\\p{L}\\p{N}])' + esc(a) + '(?![\\p{L}\\p{N}])', 'u') })));
+      pairs.sort((x, y) => y.alias.length - x.alias.length);
+      document.querySelectorAll('.news-article, .article-lead').forEach(root => {
+        const done = new Set();
+        const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+          acceptNode: n => n.parentElement && n.parentElement.closest('a, h4, button, summary') ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT
+        });
+        const nodes = [];
+        while(walker.nextNode()) nodes.push(walker.currentNode);
+        nodes.forEach(node => {
+          for(;;){
+            const text = node.nodeValue;
+            let best = null;
+            for(const p of pairs){
+              if(done.has(p.url)) continue;
+              const m = p.re.exec(text);
+              if(m && (!best || m.index < best.i || (m.index === best.i && p.alias.length > best.len))) best = { i: m.index, len: p.alias.length, url: p.url };
+            }
+            if(!best) return;
+            done.add(best.url);
+            const after = node.splitText(best.i + best.len);
+            const mid = node.splitText(best.i);
+            const a = document.createElement('a');
+            a.href = best.url; a.className = 'ficha-link'; a.textContent = mid.nodeValue;
+            mid.replaceWith(a);
+            node = after;
+          }
+        });
+      });
+    }catch(_){}
   })();
 
 </script>
