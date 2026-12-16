@@ -14,6 +14,557 @@
 // ---------------------------------------------------------------
 export const GENERAL_NEWS = [
   {
+    "slug": "horarios-campeonato-espana-absoluto-short-track-antequera-2027",
+    "date": "16 dic 2026",
+    "tag": "Short track",
+    "title": "Campeonato de España Absoluto de Short Track en Antequera: horarios completos del 19 al 21 de febrero",
+    "subtitle": "Veinticinco finales en tres días: doce el sábado, doce el domingo y el 4x400 mixto como cierre a las 13:10.",
+    "image": "/images/horarios-cto-espana-short-track-2027-portada.png",
+    "imageAlt": "Infografía de portada con los horarios del Campeonato de España Absoluto de Short Track en Antequera",
+    "imageCaption": "Infografía: @Finidiblanco.",
+    "body": "La RFEA ha publicado los horarios del Campeonato de España Absoluto de Short Track, que se disputará en Antequera (Málaga) del 19 al 21 de febrero. El viernes arrancan las pruebas combinadas, con los primeros concursos y semifinales; el sábado y el domingo se reparten las 25 finales del campeonato, hasta el 4x400 mixto que cierra el programa el domingo a las 13:10.",
+    "sections": [
+      {
+        "paragraphs": [
+          "Antequera (Málaga) · Por @Finidiblanco · Fuente: horarios publicados por la RFEA"
+        ]
+      },
+      {
+        "heading": "Lo esencial del programa",
+        "paragraphs": [
+          "El viernes 19 solo hay una final, la de longitud masculina a las 17:20. El resto de la tarde es para el heptatlón (H) y el pentatlón (M), las semifinales de 3000 m y 400 m y las eliminatorias del 200 m.",
+          "El sábado 20 es el día grande: dos finales por la mañana (altura femenina a las 10:15 y longitud femenina a las 11:50) y diez por la tarde, desde la pértiga femenina (16:00) hasta las finales del 60 m, a las 19:20 (H) y 19:30 (M).",
+          "El domingo 21 se cierra con otras doce finales entre las 10:30 y las 13:10: pértiga masculina, peso femenino, triple masculino, 200 m, 1500 m, 800 m, 60 m vallas y el 4x400 mixto."
+        ]
+      },
+      {
+        "image": "/images/horarios-cto-espana-short-track-2027-portada.png",
+        "imageAlt": "Portada de la infografía de horarios del Cto. de España Short Track",
+        "imageCaption": "Desliza la infografía: portada, finales, viernes, sábado mañana, sábado tarde y domingo.",
+        "imageWidth": 1080,
+        "imageHeight": 1350
+      },
+      {
+        "heading": "Todas las finales de un vistazo",
+        "paragraphs": [
+          "Cuándo se decide cada prueba, con las que se resuelven en la sesión del sábado en rojo y las del domingo en verde en la infografía."
+        ],
+        "tables": [
+          {
+            "caption": "Horario de las finales",
+            "headers": [
+              "Prueba",
+              "Hombres",
+              "Mujeres"
+            ],
+            "rows": [
+              [
+                "60 m",
+                "Sáb 19:20",
+                "Sáb 19:30"
+              ],
+              [
+                "60 m vallas",
+                "Dom 13:00",
+                "Dom 12:45"
+              ],
+              [
+                "200 m",
+                "Dom 11:30",
+                "Dom 11:10"
+              ],
+              [
+                "400 m",
+                "Sáb 18:45",
+                "Sáb 19:05"
+              ],
+              [
+                "800 m",
+                "Dom 12:35",
+                "Dom 12:25"
+              ],
+              [
+                "1500 m",
+                "Dom 12:10",
+                "Dom 11:50"
+              ],
+              [
+                "3000 m",
+                "Sáb 18:05",
+                "Sáb 18:25"
+              ],
+              [
+                "Altura",
+                "Sáb 17:00",
+                "Sáb 10:15"
+              ],
+              [
+                "Pértiga",
+                "Dom 10:30",
+                "Sáb 16:00"
+              ],
+              [
+                "Longitud",
+                "Vie 17:20",
+                "Sáb 11:50"
+              ],
+              [
+                "Triple",
+                "Dom 11:45",
+                "Sáb 17:45"
+              ],
+              [
+                "Peso",
+                "Sáb 16:20",
+                "Dom 11:20"
+              ],
+              [
+                "4x400 m mixto",
+                "Dom 13:10 (mixto)",
+                ""
+              ]
+            ]
+          }
+        ],
+        "image": "/images/horarios-cto-espana-short-track-2027-finales.png",
+        "imageAlt": "Infografía con las 25 finales del Campeonato de España de Short Track",
+        "imageCaption": "Infografía: @Finidiblanco.",
+        "imageWidth": 1080,
+        "imageHeight": 1350
+      },
+      {
+        "heading": "Viernes 19 de febrero",
+        "paragraphs": [
+          "Combinadas, semifinales y la primera final."
+        ],
+        "tables": [
+          {
+            "caption": "Viernes 19 de febrero",
+            "headers": [
+              "Hora",
+              "Prueba",
+              "Fase",
+              "Cat."
+            ],
+            "rows": [
+              [
+                "15:00",
+                "60 m",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "15:15",
+                "60 m vallas",
+                "Pentatlón",
+                "M"
+              ],
+              [
+                "15:45",
+                "Longitud",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "15:55",
+                "Altura",
+                "Pentatlón",
+                "M"
+              ],
+              [
+                "16:30",
+                "3000 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "17:10",
+                "Peso",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "17:15",
+                "3000 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "17:20",
+                "Longitud",
+                "Final",
+                "H"
+              ],
+              [
+                "17:55",
+                "200 m",
+                "Eliminatorias",
+                "M"
+              ],
+              [
+                "18:20",
+                "Peso",
+                "Pentatlón",
+                "M"
+              ],
+              [
+                "18:30",
+                "Altura",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "18:45",
+                "200 m",
+                "Eliminatorias",
+                "H"
+              ],
+              [
+                "19:30",
+                "Longitud",
+                "Pentatlón",
+                "M"
+              ],
+              [
+                "19:35",
+                "400 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "20:15",
+                "400 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "20:55",
+                "800 m",
+                "Pentatlón",
+                "M"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sábado 20 de febrero · mañana",
+        "paragraphs": [
+          "Eliminatorias, semifinales y cierre del heptatlón."
+        ],
+        "tables": [
+          {
+            "caption": "Sábado 20 de febrero · mañana",
+            "headers": [
+              "Hora",
+              "Prueba",
+              "Fase",
+              "Cat."
+            ],
+            "rows": [
+              [
+                "10:00",
+                "60 m vallas",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "10:15",
+                "Altura",
+                "Final",
+                "M"
+              ],
+              [
+                "10:20",
+                "60 m",
+                "Eliminatorias",
+                "M"
+              ],
+              [
+                "10:50",
+                "Pértiga",
+                "Heptatlón",
+                "H"
+              ],
+              [
+                "10:55",
+                "60 m",
+                "Eliminatorias",
+                "H"
+              ],
+              [
+                "11:25",
+                "1500 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "11:50",
+                "Longitud",
+                "Final",
+                "M"
+              ],
+              [
+                "12:00",
+                "1500 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "12:35",
+                "800 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "13:05",
+                "800 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "13:35",
+                "1000 m",
+                "Heptatlón",
+                "H"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sábado 20 de febrero · tarde",
+        "paragraphs": [
+          "Diez finales, con el 60 m a las 19:20 y 19:30."
+        ],
+        "tables": [
+          {
+            "caption": "Sábado 20 de febrero · tarde",
+            "headers": [
+              "Hora",
+              "Prueba",
+              "Fase",
+              "Cat."
+            ],
+            "rows": [
+              [
+                "16:00",
+                "Pértiga",
+                "Final",
+                "M"
+              ],
+              [
+                "16:05",
+                "60 m vallas",
+                "Eliminatorias",
+                "H"
+              ],
+              [
+                "16:20",
+                "Peso",
+                "Final",
+                "H"
+              ],
+              [
+                "16:30",
+                "60 m vallas",
+                "Eliminatorias",
+                "M"
+              ],
+              [
+                "16:55",
+                "200 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "17:00",
+                "Altura",
+                "Final",
+                "H"
+              ],
+              [
+                "17:15",
+                "200 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "17:35",
+                "60 m",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "17:45",
+                "Triple",
+                "Final",
+                "M"
+              ],
+              [
+                "17:50",
+                "60 m",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "18:05",
+                "3000 m",
+                "Final",
+                "H"
+              ],
+              [
+                "18:25",
+                "3000 m",
+                "Final",
+                "M"
+              ],
+              [
+                "18:45",
+                "400 m",
+                "Final (B-A)",
+                "H"
+              ],
+              [
+                "19:05",
+                "400 m",
+                "Final (B-A)",
+                "M"
+              ],
+              [
+                "19:20",
+                "60 m",
+                "Final",
+                "H"
+              ],
+              [
+                "19:30",
+                "60 m",
+                "Final",
+                "M"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Domingo 21 de febrero",
+        "paragraphs": [
+          "Doce finales, con el 4x400 mixto de cierre a las 13:10."
+        ],
+        "tables": [
+          {
+            "caption": "Domingo 21 de febrero",
+            "headers": [
+              "Hora",
+              "Prueba",
+              "Fase",
+              "Cat."
+            ],
+            "rows": [
+              [
+                "10:30",
+                "Pértiga",
+                "Final",
+                "H"
+              ],
+              [
+                "10:35",
+                "60 m vallas",
+                "Semifinales",
+                "M"
+              ],
+              [
+                "10:55",
+                "60 m vallas",
+                "Semifinales",
+                "H"
+              ],
+              [
+                "11:10",
+                "200 m",
+                "Final (B-A)",
+                "M"
+              ],
+              [
+                "11:20",
+                "Peso",
+                "Final",
+                "M"
+              ],
+              [
+                "11:30",
+                "200 m",
+                "Final (B-A)",
+                "H"
+              ],
+              [
+                "11:45",
+                "Triple",
+                "Final",
+                "H"
+              ],
+              [
+                "11:50",
+                "1500 m",
+                "Final",
+                "M"
+              ],
+              [
+                "12:10",
+                "1500 m",
+                "Final",
+                "H"
+              ],
+              [
+                "12:25",
+                "800 m",
+                "Final",
+                "M"
+              ],
+              [
+                "12:35",
+                "800 m",
+                "Final",
+                "H"
+              ],
+              [
+                "12:45",
+                "60 m vallas",
+                "Final",
+                "M"
+              ],
+              [
+                "13:00",
+                "60 m vallas",
+                "Final",
+                "H"
+              ],
+              [
+                "13:10",
+                "4x400 m mixto",
+                "Final",
+                "X"
+              ]
+            ]
+          }
+        ],
+        "after": [
+          "Los horarios son los publicados por la RFEA y pueden sufrir cambios: conviene confirmarlos en la web de la federación antes del campeonato. \"Final (B-A)\" indica que la final se disputa en series y el resultado se decide por tiempos."
+        ]
+      },
+      {
+        "heading": "Antequera, una pista que conocemos",
+        "paragraphs": [
+          "La pista de Antequera ya ha sido escenario de campeonatos andaluces de short track esta temporada. Aquí tienes nuestras crónicas: <a href=\"/noticias/cronica-campeonato-andalucia-clubes-sub20-short-track-2026\">Andaluz de Clubes Sub20</a>, <a href=\"/noticias/cronica-andaluz-clubes-absoluto-1-division-short-track-2026\">Absoluto 1.ª División</a> y <a href=\"/noticias/cronica-andaluz-clubes-absoluto-2-division-short-track-2026\">Absoluto 2.ª División</a>."
+        ],
+        "after": [
+          "<a href=\"/images/horarios-cto-espana-short-track-2027-portada.png\" target=\"_blank\" rel=\"noopener\">Abrir la infografía a tamaño completo (PNG, 1080×1350)</a>"
+        ]
+      }
+    ]
+  },
+  {
     "slug": "cronica-atapuerca-2026",
     "date": "22 nov 2026",
     "tag": "Cross",
