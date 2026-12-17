@@ -354,7 +354,7 @@ function buildCalendario() {
   inner = inner.replace(/<li class="race"[^>]*data-date="([^"]+)"[\s\S]*?<\/li>/g, (li, date) => {
     const name = plainText((/<h3>([\s\S]*?)<\/h3>/.exec(li) || [])[1]);
     const place = plainText((/<span class="place">([\s\S]*?)<\/span>/.exec(li) || [])[1]);
-    events.push({ '@context': 'https://schema.org', '@type': 'SportsEvent', name, startDate: date, location: { '@type': 'Place', name: place, address: place }, url: ABS('/calendario/') });
+    events.push({ '@context': 'https://schema.org', '@type': 'SportsEvent', name, startDate: date, ...(/data-end="([^"]+)"/.test(li) && { endDate: /data-end="([^"]+)"/.exec(li)[1] }), location: { '@type': 'Place', name: place, address: place }, url: ABS('/calendario/') });
     const comp = COMPETICIONES.find(c => c.date === date);
     if (!comp) return li;
     const links = [];
@@ -376,9 +376,9 @@ ${inner}
 (function(){
   var today=new Date();today.setHours(0,0,0,0);var nextMarked=false;
   document.querySelectorAll('.race[data-date]').forEach(function(el){
-    var d=new Date(el.dataset.date+'T00:00:00'),diff=Math.round((d-today)/86400000),n=el.querySelector('.race-count .n'),l=el.querySelector('.race-count .l');
-    if(diff<0){el.classList.add('done');n.textContent='FIN';l.textContent='disputada';return}
-    if(diff===0){n.textContent='HOY';l.textContent='en carrera'}
+    var d=new Date(el.dataset.date+'T00:00:00'),diff=Math.round((d-today)/86400000),end=new Date((el.dataset.end||el.dataset.date)+'T00:00:00'),n=el.querySelector('.race-count .n'),l=el.querySelector('.race-count .l');
+    if(end<today){el.classList.add('done');n.textContent='FIN';l.textContent='disputada';return}
+    if(diff<=0){n.textContent='HOY';l.textContent='en carrera'}
     else if(diff===1){n.textContent='1';l.textContent='día'}
     else{n.textContent=diff;l.textContent='días'}
     if(!nextMarked){el.classList.add('next');nextMarked=true}
